@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ARENA — The World of Sport</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- HEADER — height:80px | full-width:100vw | COMPONENT_ID: HEADER_NAV_01 -->
+  <header class="site-header">
+    <div class="site-header__inner">
+      <div class="site-header__logo">ARE<span class="site-header__logo-accent">NA</span></div>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a class="site-nav__link" href="#main-content">Home</a>
+        <a class="site-nav__link" href="#sports">Sports</a>
+        <a class="site-nav__link" href="#gallery">Gallery</a>
+        <a class="site-nav__link site-nav__link--cta" href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <!-- HERO SECTION — min-height:100vh | CSS_CLASS: .hero-container -->
+    <section class="hero-container" aria-labelledby="hero-heading">
+      <div class="hero-container__overlay" aria-hidden="true"></div>
+      <div class="hero-container__content">
+        <p class="hero-container__eyebrow">Discover · Explore · Celebrate</p>
+        <h1 class="hero-container__heading" id="hero-heading">
+          The World<br><em>Plays Here.</em>
+        </h1>
+        <p class="hero-container__subtext">
+          From ancient arenas to modern stadiums — explore the sports that unite billions of people across every culture, continent, and generation.
+        </p>
+        <div class="hero-container__actions">
+          <a class="btn btn--primary" href="#sports">Explore Sports</a>
+          <a class="btn btn--secondary" href="#gallery">View Gallery</a>
+        </div>
+      </div>
+      <div class="hero-container__stats" aria-label="Platform stats">
+        <div class="hero-stat">
+          <p class="hero-stat__number">50+</p>
+          <p class="hero-stat__label">Sports</p>
+        </div>
+        <div class="hero-stat">
+          <p class="hero-stat__number">200+</p>
+          <p class="hero-stat__label">Countries</p>
+        </div>
+        <div class="hero-stat">
+          <p class="hero-stat__number">8B+</p>
+          <p class="hero-stat__label">Fans Worldwide</p>
+        </div>
+        <div class="hero-stat">
+          <p class="hero-stat__number">100+</p>
+          <p class="hero-stat__label">Years of History</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SPORTS GRID — 12 cols, gutter:24px, row-margin:60px | CSS_CLASS: .hent-cooles -->
+    <section class="content-section" id="sports" aria-labelledby="sports-heading">
+      <div class="content-section__header">
+        <p class="label">Disciplines</p>
+        <h2 class="section-heading" id="sports-heading">Sports of the World</h2>
+        <p class="section-sub">Every sport has a story — of origin, passion, and the people who made it global. Discover them all.</p>
+      </div>
+
+      <div class="hent-cooles">
+
+        <!-- Row 1 -->
+        <article class="card card--wide">
+          <div class="card__image-wrap">
+            <img
+              class="card__image"
+              src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=900&q=80"
+              alt="Packed football stadium at night with floodlights illuminating the pitch"
+              width="900" height="506"
+            />
+            <span class="card__sport-tag">⚽ Football</span>
+          </div>
+          <div class="card__body">
+            <p class="card__tag">Origin: England · 1863</p>
+            <h3 class="card__title">Football</h3>
+            <p class="card__text">Football was formally organised in England in 1863 when the Football Association established the first standardised rules. Today it is the world's most popular sport with over 4 billion fans across 200+ nations. The FIFA World Cup, held every four years, is the single most watched sporting event on the planet. From the streets of Brazil to the parks of India, football truly belongs to everyone.</p>
+          </div>
+        </article>
+
+        <article class="card card--medium">
+          <div class="card__image-wrap">
+            <img
+              class="card__image"
+              src="https://images.unsplash.com/photo-1531415074968-036ba1b575da?w=600&q=80"
+              alt="Cricket batsman playing a cover drive shot with the wicketkeeper crouching behind the stumps"
+              width="600" height="338"
+            />
+            <span class="card__sport-tag">🏏 Cricket</span>
+          </div>
+          <div class="card__body">
+            <p class="card__tag">Origin: England · 16th Century</p>
+            <h3 class="card__title">Cricket</h3>
+            <p class="card__text">Cricket originated in south-east England in the 16th century and grew into a global sport through the British Empire. It is most popular across South Asia, Australia, England, and the Caribbean, with an estimated 2.5 billion fans. The sport is played in three formats — Test, ODI, and T20 — each offering a different pace and intensity. The ICC Cricket World Cup is the sport's premier tournament.</p>
+          </div>
+        </article>
+
+        <article class="card card--small">
+          <div class="card__image-wrap">
+            <img
+              class="card__image"
+              src="https://images.unsplash.com/photo-1546519638-68e109498ffc?w=600&q=80"
+              alt="Basketball player jumping to dunk the ball through the hoop during an indoor game"
+              width="600" height="338"
+            />
+            <span class="card__sport-tag">🏀 Basketball</span>
+          </div>
+          <div class="card__body">
+            <p class="card__tag">Origin: USA · 1891</p>
+            <h3 class="card__title">Basketball</h3>
+            <p class="card__text">Invented in 1891 by Canadian-American Dr. James Naismith in Massachusetts, basketball was designed as an indoor winter sport. The NBA transformed it into a global entertainment phenomenon, with stars like Michael Jordan and LeBron James making it one of the most watched sports on Earth. It has approximately 2.2 billion fans worldwide and is especially dominant in the USA, China, and Europe.</p>
+          </div>
+        </article>
+
+        <!-- Row 2 -->
+        <article class="card card--small">
+          <div class="card__image-wrap">
+            <img
+              class="card__image"
+              src="https://images.unsplash.com/photo-1554068865-24cecd4e34b8?w=600&q=80"
+              alt="Tennis player hitting a powerful forehand on a clay court at a Grand Slam tournament"
+              width="600" height="338"
+            />
+            <span class="card__sport-tag">🎾 Tennis</span>
+          </div>
+          <div class="card__body">
+            <p class="card__tag">Origin: France · 12th Century</p>
+            <h3 class="card__title">Tennis</h3>
+            <p class="card__text">Tennis evolved from a French hand-ball game called jeu de paume in the 12th century, with the modern lawn version formalised in England in 1877. It is played in over 200 countries and has around 1 billion fans globally. The four Grand Slams — Wimbledon, Australian Open, French Open, and the US Open — are the sport's most prestigious events, attracting the world's finest athletes.</p>
+          </div>
+        </article>
+
+        <article class="card card--medium">
+          <div class="card__image-wrap">
+            <img
+              class="card__image"
+              src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80"
+              alt="Formula One racing car speeding through a circuit corner with motion blur on the tyres"
+              width="800" height="450"
+            />
+            <span class="card__sport-tag">🏎️ Formula 1</span>
+          </div>
+          <div class="card__body">
+            <p class="card__tag">Origin: Europe · 1950</p>
+            <h3 class="card__title">Formula 1</h3>
+            <p class="card__text">Formula 1 began as the FIA World Championship in 1950, with the first race held at Silverstone, England. It is the pinnacle of motorsport, combining cutting-edge engineering with extraordinary driver skill at speeds exceeding 350 km/h. The sport has over 500 million fans worldwide, with a rapidly growing audience in the USA, India, and Latin America following the surge in popularity driven by the Netflix series Drive to Survive.</p>
+          </div>
+        </article>
+
+        <article class="card card--small">
+          <div class="card__image-wrap">
+            <img
+              class="card__image"
+              src="https://images.unsplash.com/photo-1612872087720-bb876e2e67d1?w=600&q=80"
+              alt="Volleyball players jumping at the net during an indoor match with the crowd in the background"
+              width="600" height="338"
+            />
+            <span class="card__sport-tag">🏐 Volleyball</span>
+          </div>
+          <div class="card__body">
+            <p class="card__tag">Origin: USA · 1895</p>
+            <h3 class="card__title">Volleyball</h3>
+            <p class="card__text">Volleyball was invented in 1895 by William G. Morgan in Massachusetts as a less physical alternative to basketball. It became an Olympic sport in 1964 and is now one of the most played sports on earth with over 800 million participants across 220 countries. Brazil and Russia are dominant forces, while beach volleyball — played on sand in pairs — has become one of the most popular and exciting Olympic events.</p>
+          </div>
+        </article>
+
+        <!-- Row 3 -->
+        <article class="card card--medium">
+          <div class="card__image-wrap">
+            <img
+              class="card__image"
+              src="https://images.unsplash.com/photo-1519315901367-f34ff9154487?w=800&q=80"
+              alt="Competitive swimmer mid-stroke in a pool lane during a championship race"
+              width="800" height="450"
+            />
+            <span class="card__sport-tag">🏊 Swimming</span>
+          </div>
+          <div class="card__body">
+            <p class="card__tag">Origin: Austria · 1810</p>
+            <h3 class="card__title">Swimming</h3>
+            <p class="card__text">Competitive swimming began in Austria in 1810 and was one of the original sports at the first modern Olympics in Athens in 1896. It is one of the most watched Olympic disciplines, with legends like Michael Phelps — the most decorated Olympian of all time with 23 gold medals — captivating audiences around the globe. Swimming is practiced recreationally by hundreds of millions of people worldwide.</p>
+          </div>
+        </article>
+
+        <article class="card card--medium">
+          <div class="card__image-wrap">
+            <img
+              class="card__image"
+              src="https://images.unsplash.com/photo-1599058917212-d750089bc07e?w=800&q=80"
+              alt="Badminton player leaping to smash the shuttlecock over the net in a competitive indoor match"
+              width="800" height="450"
+            />
+            <span class="card__sport-tag">🏸 Badminton</span>
+          </div>
+          <div class="card__body">
+            <p class="card__tag">Origin: India · 1873</p>
+            <h3 class="card__title">Badminton</h3>
+            <p class="card__text">Badminton traces its roots to the game of Poona, played by British army officers in India around 1873, and was later formalised at the Duke of Beaufort's estate called Badminton House in England. It became an Olympic sport in 1992 and today has over 220 million players, making it the second most played sport globally. China, Indonesia, and South Korea dominate the international circuit.</p>
+          </div>
+        </article>
+
+        <article class="card card--small">
+          <div class="card__image-wrap">
+            <img
+              class="card__image"
+              src="https://images.unsplash.com/photo-1512299286776-c18be8ed6a1a?q=80&w=1170"
+              alt="Rugby players competing in a lineout with players lifted high to catch the ball"
+              width="600" height="338"
+            />
+            <span class="card__sport-tag">🏉 Rugby</span>
+          </div>
+          <div class="card__body">
+            <p class="card__tag">Origin: England · 1823</p>
+            <h3 class="card__title">Rugby</h3>
+            <p class="card__text">Rugby was born in 1823 at Rugby School in England when William Webb Ellis reportedly picked up the ball and ran with it during a football match. The sport now has over 400 million fans across more than 120 countries. New Zealand's All Blacks are the most iconic team in the sport's history, while the Rugby World Cup — held every four years — draws massive global audiences from Europe to the Pacific Islands.</p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- DID YOU KNOW SECTION -->
+    <section class="stats-section" aria-labelledby="facts-heading">
+      <div class="stats-section__inner">
+        <p class="label label--light">Did you know</p>
+        <h2 class="section-heading section-heading--light" id="facts-heading">Sport by the Numbers</h2>
+        <p class="section-sub section-sub--light">The scale of the sporting world is staggering — here are some numbers that put it all into perspective.</p>
+        <div class="stats-grid">
+          <div class="stat-card">
+            <p class="stat-card__icon">🌍</p>
+            <h3 class="stat-card__title">4 Billion</h3>
+            <p class="stat-card__badge stat-card__badge--green">Football Fans</p>
+            <p class="stat-card__text">Football is followed by roughly half the world's population, making it the most culturally significant sport ever played. No other game comes close to its global reach — it is played on every continent, in every country, at every level.</p>
+          </div>
+          <div class="stat-card">
+            <p class="stat-card__icon">🏅</p>
+            <h3 class="stat-card__title">206 Nations</h3>
+            <p class="stat-card__badge stat-card__badge--gold">Olympic Games</p>
+            <p class="stat-card__text">The modern Olympic Games, revived in Athens in 1896, now bring together athletes from 206 countries every four years. The Summer Olympics features over 30 sports and more than 300 events — the largest peaceful gathering of nations on the planet.</p>
+          </div>
+          <div class="stat-card">
+            <p class="stat-card__icon">📺</p>
+            <h3 class="stat-card__title">5 Billion</h3>
+            <p class="stat-card__badge stat-card__badge--silver">2022 World Cup Viewers</p>
+            <p class="stat-card__text">The 2022 FIFA World Cup Final between Argentina and France was watched by an estimated 5 billion people — making it the single most viewed broadcast event in human history. It surpassed the Moon landing as the most watched moment on television.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY SECTION -->
+    <section class="gallery-section" id="gallery" aria-labelledby="gallery-heading">
+      <div class="gallery-section__header">
+        <p class="label">Sport in frame</p>
+        <h2 class="section-heading" id="gallery-heading">The Beautiful World of Sport</h2>
+        <p class="section-sub">Moments of glory, passion, and pure human effort — captured from arenas around the world.</p>
+      </div>
+      <div class="gallery-grid">
+        <figure class="gallery-grid__item gallery-grid__item--tall">
+          <img
+            src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=700&q=80"
+            alt="Football stadium with roaring fans and bright floodlights creating an electric atmosphere"
+            width="700" height="933"
+          />
+        </figure>
+        <figure class="gallery-grid__item gallery-grid__item--tall">
+          <img
+            src="https://images.unsplash.com/photo-1531415074968-036ba1b575da?w=700&q=80"
+            alt="Cricket bowler mid-delivery stride releasing the ball at high speed on a sunny afternoon"
+            width="700" height="933"
+          />
+        </figure>
+        <figure class="gallery-grid__item gallery-grid__item--tall">
+          <img
+            src="https://images.unsplash.com/photo-1612872087720-bb876e2e67d1?w=700&q=80"
+            alt="Volleyball players competing at the net in a high-intensity indoor championship match"
+            width="700" height="933"
+          />
+        </figure>
+        <figure class="gallery-grid__item gallery-grid__item--wide">
+          <img
+            src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1000&q=80"
+            alt="Formula One cars racing side by side through a high-speed circuit corner at dusk"
+            width="1000" height="563"
+          />
+        </figure>
+        <figure class="gallery-grid__item gallery-grid__item--tall">
+          <img
+            src="https://images.unsplash.com/photo-1554068865-24cecd4e34b8?w=700&q=80"
+            alt="Tennis player celebrating match point victory with arms raised on centre court"
+            width="700" height="933"
+          />
+        </figure>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER — min-height:400px | CONTACT INFO BLOCK -->
+  <footer class="site-footer" id="contact">
+    <div class="site-footer__inner">
+
+      <div class="site-footer__brand">
+        <p class="site-footer__logo">ARE<span class="site-header__logo-accent">NA</span></p>
+        <p class="site-footer__desc">Your home for exploring the world's greatest sports — their history, culture, and the billions of people who love them.</p>
+      </div>
+
+      <div class="site-footer__col">
+        <h4 class="site-footer__col-title">Navigate</h4>
+        <ul class="site-footer__links">
+          <li><a class="site-footer__link" href="#main-content">Home</a></li>
+          <li><a class="site-footer__link" href="#sports">Sports</a></li>
+          <li><a class="site-footer__link" href="#gallery">Gallery</a></li>
+          <li><a class="site-footer__link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="site-footer__col">
+        <h4 class="site-footer__col-title">Links</h4>
+        <ul class="site-footer__links">
+          <li><a class="site-footer__link" href="#">About ARENA</a></li>
+          <li><a class="site-footer__link" href="#">All Sports A–Z</a></li>
+          <li><a class="site-footer__link" href="#">History</a></li>
+          <li><a class="site-footer__link" href="#">Olympics</a></li>
+        </ul>
+      </div>
+
+      <div class="site-footer__col">
+        <h4 class="site-footer__col-title">Follow</h4>
+        <ul class="site-footer__links">
+          <li><a class="site-footer__link" href="#">Instagram</a></li>
+          <li><a class="site-footer__link" href="#">Twitter / X</a></li>
+          <li><a class="site-footer__link" href="#">YouTube</a></li>
+          <li><a class="site-footer__link" href="#">TikTok</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- CONTACT INFO BLOCK — MATERIAL: DIV -->
+    <div class="contact-info-block">
+      <div class="contact-info-block__inner">
+        <p class="contact-info-block__copy">© 2026 ARENA Sports Media. All rights reserved.</p>
+        <div class="contact-info-block__links">
+          <a class="contact-info-block__link" href="mailto:hello@arena.com">hello@arena.com</a>
+          <a class="contact-info-block__link" href="#">Privacy Policy</a>
+          <a class="contact-info-block__link" href="#">Terms</a>
+        </div>
+      </div>
+    </div>
+
+  </footer>
+
+</body>
+</html>
